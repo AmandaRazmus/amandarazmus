@@ -1,5 +1,5 @@
 <h2> Hi, I'm Amanda Razmus! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<p><em>Graduate of <a href="http://www.kalacademy.org/">Kal Academy Fullstack Web Development Bootcamp</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"></br>Freelancer at <a href="https://www.amandarazmus.com/web.html/">AR Design</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+<p><em>Graduate of <a href="http://www.kalacademy.org/">Kal Academy Fullstack Web Development Bootcamp</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"></br>Freelancer at <a href="https://www.amandarazmus.com/web.html/">Raz Labs</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 </em></p>
 
 [![GitHub Raz](https://img.shields.io/github/followers/amandarazmus?label=follow&style=social)](https://github.com/amandarazmus)
@@ -12,12 +12,7 @@
 const Raz = {
   pronouns: "they" | "she" | "her",
   code: [Javascript, Typescript, HTML, CSS],
-  tools: [React, Redux, Node, APIs, MongoDB, AWS, Google Analytics and many more],
-  architecture: ["microservices", "event-driven", "design system pattern"],
-  techCommunities: {
-                        scholarship winner: "Grace Hopper",
-                        member: "Women in Tech",
-                      },
+  tools: [Claude Code, ChatGPT, Gemini, React, Redux, Node, APIs, MongoDB, AWS, Google Analytics and many more],
 }
 ```
 
